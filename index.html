@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Nalia</title>
+  <meta name="description" content="Nalia, sua secretária pessoal digital: compromissos, tarefas, lembretes, notas e listas em um só lugar, com mais leveza no seu dia.">
+  <meta name="theme-color" content="#F6F3EA">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Nalia">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <button type="button" class="skip" id="skip">Ir para o conteúdo</button>
+  <div id="app">
+    <div id="banner"></div>
+    <main id="view" class="view" tabindex="-1"></main>
+    <nav id="tabbar" class="tabbar" aria-label="Navegação principal"></nav>
+    <button type="button" id="fab" class="fab" aria-label="Adicionar: tarefa, compromisso, lembrete, nota ou lista" hidden></button>
+  </div>
+  <div id="overlay-root"></div>
+  <div id="toast-root" class="toasts" aria-live="polite"></div>
+  <noscript><p>O Nalia precisa do JavaScript ativado para funcionar.</p></noscript>
+  <script src="js/core.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/forms.js"></script>
+  <script src="js/views-a.js"></script>
+  <script src="js/views-b.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
